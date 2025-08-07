@@ -1,0 +1,33 @@
+body{
+    text-align: center;
+    
+
+}
+
+.btn{
+    height: 200px ;
+    width: 200px;
+    border: 10px solid black;
+    border-radius: 40px ;
+    margin: 2.5rem;
+
+}
+.btn-contener{
+    display: flex;
+    justify-content: center;
+}
+#pink{
+    background-color: pink;
+}
+#aqua{
+    background-color: aqua;
+}
+#orange{
+    background-color: orange;
+}
+#blue{
+    background-color:rgba(0, 0, 255, 0.455);
+}
+.flash{
+    background-color: white;
+}
